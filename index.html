@@ -3,256 +3,568 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alisa Mikhailovna Kujou - The Solitary Princess</title>
+    <title>Alisa Mikhailovna Kujou — The Solitary Princess</title>
+    <meta name="description" content="Unofficial fan tribute and illustration archive for Alisa Mikhailovna Kujou (Alya) from Alya Sometimes Hides Her Feelings in Russian (Roshidere).">
+    <meta name="theme-color" content="#f8f7f4" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://alisa-mikhailovna.github.io/">
+    <meta property="og:title" content="Alisa Mikhailovna Kujou — The Solitary Princess">
+    <meta property="og:description" content="Unofficial fan tribute, character dossier, and illustration archive for Alisa Mikhailovna Kujou from Roshidere.">
+    <meta property="og:image" content="https://alisa-mikhailovna.github.io/images/alisa-light-novel-cover.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Alisa Mikhailovna Kujou — The Solitary Princess">
+    <meta name="twitter:description" content="Unofficial fan tribute and illustration archive for Alisa Mikhailovna Kujou (Alya).">
+    <meta name="twitter:image" content="https://alisa-mikhailovna.github.io/images/alisa-light-novel-cover.webp">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e40af'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                if (saved === 'dark' || (!saved && prefersDark)) {
+                    document.documentElement.setAttribute('data-theme', 'dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header class="hero-section">
-        <div class="container">
-            <div class="hero-content">
-                <div class="character-image">
-                    <div class="image-carousel">
-                        <div class="carousel-container">
-                            <div class="carousel-slide active">
-                                <img src="images/alisa-light-novel-cover.png" alt="Alisa - Light Novel Cover" class="carousel-image">
-                                <div class="image-placeholder" style="display: none;">
-                                    <span>Alisa - Light Novel Cover</span>
-                                </div>
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="images/alisa-school-uniform.png" alt="Alisa - School Uniform" class="carousel-image">
-                                <div class="image-placeholder" style="display: none;">
-                                    <span>Alisa - School Uniform</span>
-                                </div>
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="images/alisa-casual-outfit.png" alt="Alisa - Casual Outfit" class="carousel-image">
-                                <div class="image-placeholder" style="display: none;">
-                                    <span>Alisa - Casual Outfit</span>
-                                </div>
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="images/alisa-special-art.png" alt="Alisa - Special Illustration" class="carousel-image">
-                                <div class="image-placeholder" style="display: none;">
-                                    <span>Alisa - Special Illustration</span>
-                                </div>
-                            </div>
-                            <div class="carousel-slide">
-                                <img src="images/alisa-manga-art.png" alt="Alisa - Manga Art" class="carousel-image">
-                                <div class="image-placeholder" style="display: none;">
-                                    <span>Alisa - Manga Art</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="carousel-controls">
-                            <button class="carousel-btn prev" onclick="changeSlide(-1)">❮</button>
-                            <button class="carousel-btn next" onclick="changeSlide(1)">❯</button>
-                        </div>
-                        <div class="carousel-indicators">
-                            <span class="indicator active" onclick="currentSlide(1)"></span>
-                            <span class="indicator" onclick="currentSlide(2)"></span>
-                            <span class="indicator" onclick="currentSlide(3)"></span>
-                            <span class="indicator" onclick="currentSlide(4)"></span>
-                            <span class="indicator" onclick="currentSlide(5)"></span>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+        <div class="container nav-inner">
+            <a href="#top" class="brand-mark">
+                <span class="brand-dot" aria-hidden="true"></span>
+                <span>Alisa Kujou</span>
+            </a>
+
+            <div class="nav-right">
+                <ul id="nav-menu" class="nav-links">
+                    <li><a href="#appearance">Appearance</a></li>
+                    <li><a href="#personality">Personality</a></li>
+                    <li><a href="#background">Background</a></li>
+                    <li><a href="#relationships">Relationships</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#trivia">Trivia</a></li>
+                    <li><a href="#series">Series</a></li>
+                </ul>
+
+                <button
+                    type="button"
+                    class="theme-toggle"
+                    id="themeToggle"
+                    aria-label="Switch to dark theme"
+                    aria-pressed="false"
+                >
+                    <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                    <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2"></path>
+                        <path d="M12 20v2"></path>
+                        <path d="m4.93 4.93 1.41 1.41"></path>
+                        <path d="m17.66 17.66 1.41 1.41"></path>
+                        <path d="M2 12h2"></path>
+                        <path d="M20 12h2"></path>
+                        <path d="m6.34 17.66-1.41 1.41"></path>
+                        <path d="m19.07 4.93-1.41 1.41"></path>
+                    </svg>
+                </button>
+
+                <button
+                    type="button"
+                    class="nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                    aria-label="Toggle navigation menu"
+                >
+                    <svg class="icon-menu" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="17" x2="20" y2="17"></line>
+                    </svg>
+                    <svg class="icon-close" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div class="read-progress" aria-hidden="true"></div>
+    </nav>
+
+    <header id="top" class="hero-section">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <p class="hero-meta">Seirei Private Academy · Student Council Treasurer</p>
+                <h1>Alisa Mikhailovna Kujou</h1>
+                <p class="hero-japanese">
+                    <span lang="ja">アリサ・ミハイロヴナ・九条</span>
+                    <span class="hero-name-sep" aria-hidden="true">·</span>
+                    <span lang="ru">Алиса Михайловна Кудзё</span>
+                </p>
+                <p class="hero-epithet">The Solitary Princess (<span lang="ja">孤高のお姫様</span>)</p>
+                <p class="hero-description">
+                    A first-year honor student at Seirei Private Academy who holds the top academic rank, serves as Student Council Treasurer, and balances cool composure with an unguarded tsundere side.
+                </p>
+                <div class="hero-actions">
+                    <a href="#gallery" class="btn btn-primary">Explore Gallery</a>
+                    <a href="#appearance" class="btn btn-secondary">Character Profile</a>
+                </div>
+
+                <div class="whisper-card" aria-label="Russian whisper archive">
+                    <div class="whisper-header">
+                        <span class="whisper-label">Whispered in Russian</span>
+                        <div class="whisper-controls">
+                            <span class="whisper-counter" id="whisperCounter">01 / 03</span>
+                            <button type="button" class="whisper-next" id="whisperNextBtn" aria-label="Next Russian phrase">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
                         </div>
                     </div>
+                    <div class="whisper-body">
+                        <div class="whisper-phrase-group">
+                            <p class="whisper-ru" id="whisperRu" lang="ru">«Милашка...»</p>
+                            <p class="whisper-romaji" id="whisperRomaji">Milashka</p>
+                        </div>
+                        <button type="button" class="whisper-reveal-btn" id="whisperRevealBtn" aria-expanded="false">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m5 8 6 6"></path>
+                                <path d="m4 14 6-6 2-3"></path>
+                                <path d="M2 5h12"></path>
+                                <path d="M7 2h1"></path>
+                                <path d="m22 22-5-10-5 10"></path>
+                                <path d="M14 18h6"></path>
+                            </svg>
+                            <span id="whisperRevealLabel">Translate</span>
+                        </button>
+                    </div>
+                    <p class="whisper-meaning" id="whisperMeaning" hidden></p>
                 </div>
-                <div class="hero-text">
-                    <h1>Alisa Mikhailovna Kujou</h1>
-                    <p class="subtitle">アリサ・ミハイロヴナ・九条</p>
-                    <p class="nickname">The Solitary Princess</p>
-                    <p class="description">A first-year student at Seirei Private Academy, honor student with the highest grades, and the Student Council Treasurer. Known for her ethereal beauty and tsundere personality.</p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="portrait-frame" role="region" aria-roledescription="carousel" aria-label="Character illustrations">
+                    <div class="carousel-stage">
+                        <figure class="carousel-slide is-active" data-title="Official Light Novel Cover">
+                            <img src="images/alisa-light-novel-cover.webp" width="1600" height="1147" alt="Alisa Mikhailovna Kujou on the light novel cover in a white dress" class="carousel-image" fetchpriority="high">
+                            <div class="image-fallback" hidden>
+                                <span>Light Novel Cover</span>
+                            </div>
+                        </figure>
+                        <figure class="carousel-slide" data-title="Seirei Academy Uniform">
+                            <img src="images/alisa-school-uniform.webp" width="1116" height="1600" alt="Alisa Mikhailovna Kujou in her Seirei Private Academy school uniform" class="carousel-image" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden>
+                                <span>School Uniform</span>
+                            </div>
+                        </figure>
+                        <figure class="carousel-slide" data-title="Everyday Casual Outfit">
+                            <img src="images/alisa-casual-outfit.webp" width="1200" height="675" alt="Alisa Mikhailovna Kujou wearing everyday casual clothes" class="carousel-image" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden>
+                                <span>Casual Outfit</span>
+                            </div>
+                        </figure>
+                        <figure class="carousel-slide" data-title="Special Illustration">
+                            <img src="images/alisa-special-art.webp" width="1200" height="675" alt="Close-up illustration of Alisa Mikhailovna Kujou smiling" class="carousel-image" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden>
+                                <span>Special Illustration</span>
+                            </div>
+                        </figure>
+                        <figure class="carousel-slide" data-title="Manga Adaptation Panel">
+                            <img src="images/alisa-manga-art.webp" width="1000" height="1571" alt="Black and white manga illustration of Alisa Mikhailovna Kujou" class="carousel-image" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden>
+                                <span>Manga Art</span>
+                            </div>
+                        </figure>
+
+                        <div class="carousel-controls">
+                            <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous illustration">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"></polyline>
+                                </svg>
+                            </button>
+                            <button type="button" class="carousel-btn" data-carousel-next aria-label="Next illustration">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="carousel-footer">
+                        <span class="carousel-caption" aria-live="polite">Official Light Novel Cover</span>
+                        <div class="carousel-meta">
+                            <span class="carousel-counter" aria-hidden="true">01 / 05</span>
+                            <div class="carousel-indicators" role="tablist" aria-label="Select character illustration">
+                                <button type="button" class="indicator is-active" role="tab" aria-selected="true" aria-label="Slide 1: Official Light Novel Cover" data-slide-to="0"></button>
+                                <button type="button" class="indicator" role="tab" aria-selected="false" aria-label="Slide 2: Seirei Academy Uniform" data-slide-to="1"></button>
+                                <button type="button" class="indicator" role="tab" aria-selected="false" aria-label="Slide 3: Everyday Casual Outfit" data-slide-to="2"></button>
+                                <button type="button" class="indicator" role="tab" aria-selected="false" aria-label="Slide 4: Special Illustration" data-slide-to="3"></button>
+                                <button type="button" class="indicator" role="tab" aria-selected="false" aria-label="Slide 5: Manga Adaptation Panel" data-slide-to="4"></button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </header>
 
-    <nav class="navigation">
+    <main id="main-content" class="main-content">
         <div class="container">
-            <ul>
-                <li><a href="#appearance">Appearance</a></li>
-                <li><a href="#personality">Personality</a></li>
-                <li><a href="#background">Background</a></li>
-                <li><a href="#relationships">Relationships</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#trivia">Trivia</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <main class="main-content">
-        <div class="container">
-            <section id="appearance" class="content-section">
-                <h2>Appearance</h2>
-                <div class="info-grid">
-                    <div class="info-card">
-                        <h3>Physical Features</h3>
-                        <ul>
-                            <li><strong>Height:</strong> 170 cm</li>
-                            <li><strong>Eye Color:</strong> Blue (sapphire-like)</li>
-                            <li><strong>Hair Color:</strong> Silver (originally blonde)</li>
-                            <li><strong>Complexion:</strong> Milky-white, almost translucent</li>
-                        </ul>
+            <section id="appearance" class="content-section" aria-labelledby="heading-appearance">
+                <div class="section-header">
+                    <span class="section-index">01</span>
+                    <h2 id="heading-appearance">Appearance</h2>
+                </div>
+                <div class="appearance-grid">
+                    <div class="surface-card">
+                        <h3>Physical features</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>Height</dt>
+                                <dd class="mono-value">170 cm</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Eye color</dt>
+                                <dd>Blue (sapphire-like)</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Hair color</dt>
+                                <dd>Silver (originally blonde)</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Complexion</dt>
+                                <dd>Milky-white, almost translucent</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Blood type</dt>
+                                <dd class="mono-value">A</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Visual acuity</dt>
+                                <dd class="mono-value">20 / 15</dd>
+                            </div>
+                        </dl>
                     </div>
-                    <div class="info-card">
-                        <h3>Distinctive Traits</h3>
-                        <ul>
-                            <li>Long silver hair in a half ponytail</li>
-                            <li>Almond-shaped eyes</li>
-                            <li>Hourglass silhouette</li>
-                            <li>Elongated limbs</li>
+                    <div class="surface-card">
+                        <h3>Distinctive traits</h3>
+                        <ul class="trait-list">
+                            <li>Long silver hair styled in a half ponytail</li>
+                            <li>Sharp almond-shaped sapphire eyes</li>
+                            <li>Balanced hourglass silhouette</li>
+                            <li>Graceful, elongated proportions</li>
                             <li>Harmonious blend of Russian and Japanese features</li>
                         </ul>
                     </div>
                 </div>
             </section>
 
-            <section id="personality" class="content-section">
-                <h2>Personality</h2>
-                <div class="personality-grid">
-                    <div class="personality-card">
+            <section id="personality" class="content-section" aria-labelledby="heading-personality">
+                <div class="section-header">
+                    <span class="section-index">02</span>
+                    <h2 id="heading-personality">Personality</h2>
+                </div>
+                <div class="dossier-grid">
+                    <article class="dossier-cell">
+                        <span class="cell-index">01</span>
                         <h3>Academic Excellence</h3>
-                        <p>Always ranks first in class tests, excels in sports, and serves as Student Council Treasurer since her first year. She's an honor student with excellent grades and good conduct.</p>
-                    </div>
-                    <div class="personality-card">
+                        <p>Consistently ranks first in class examinations, excels in athletics, and has served as Student Council Treasurer since her first year, upholding strict conduct and top grades.</p>
+                    </article>
+
+                    <article class="dossier-cell">
+                        <span class="cell-index">02</span>
                         <h3>Tsundere Nature</h3>
-                        <p>Often teases Masachika Kuze and is a possessive type who gets jealous easily, especially when he interacts with other girls. She's hopelessly in love with him but often unaware of her intense feelings.</p>
-                    </div>
-                    <div class="personality-card">
-                        <h3>Beauty & Pride</h3>
-                        <p>Understands that beauty is a weapon in interpersonal relationships and is very proud of her appearance, which rivals any celebrity. She doesn't use makeup due to school regulations but maintains her natural beauty.</p>
-                    </div>
-                    <div class="personality-card">
+                        <p>Frequently teases Masachika Kuze and hides her possessiveness behind sharp remarks, often growing jealous when he speaks with other girls while remaining unaware of how deeply she loves him.</p>
+                    </article>
+
+                    <article class="dossier-cell">
+                        <span class="cell-index">03</span>
+                        <h3>Beauty &amp; Pride</h3>
+                        <p>Understands the social weight of her appearance and carries quiet pride in her looks, maintaining her natural features without makeup in accordance with school rules.</p>
+                    </article>
+
+                    <article class="dossier-cell">
+                        <span class="cell-index">04</span>
                         <h3>Independence</h3>
-                        <p>Doesn't particularly care about others, for better or worse. She's known for being exceptionally hard on her neighbor in class, who represents the school's unseriousness.</p>
-                    </div>
+                        <p>Maintains cool emotional distance from most classmates and holds high standards for those around her, especially toward her laid-back desk neighbor in class.</p>
+                    </article>
                 </div>
+                <blockquote class="archival-quote">
+                    <p>“I admit I'm better-looking and more gifted than the average person, but I've never taken that for granted. Not even once. I don't like people thinking I was just born with what I've worked so hard for.”</p>
+                    <footer>— Alisa to Masachika Kuze, Light Novel Vol. 1, Chapter 4</footer>
+                </blockquote>
             </section>
 
-            <section id="background" class="content-section">
-                <h2>Background</h2>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <h3>Early Life</h3>
-                        <p>Comes from a well-off family with privileges and a nurturing environment. Despite being handed advantages in life, she's determined to be defined by her efforts and always striving for the top.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Time in Vladivostok</h3>
-                        <p>Her cold and rigid personality developed during her time in Vladivostok, where disappointment and lack of motivation from classmates made her realize their ignorance, creating unconscious condescension within her.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Return to Japan</h3>
-                        <p>In her third year of junior high school, she returned to Japan due to her father's work. On her parents' recommendation, she transferred to Seirei Educational Institute, a prestigious school considered one of the best in Japan.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <h3>Academic Success</h3>
-                        <p>Despite being away from Japan for 5 years, she scored first place in her school year on the proficiency test right after transferring, instantly making her popular among students.</p>
-                    </div>
+            <section id="background" class="content-section" aria-labelledby="heading-background">
+                <div class="section-header">
+                    <span class="section-index">03</span>
+                    <h2 id="heading-background">Background</h2>
                 </div>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <span class="timeline-step" aria-hidden="true">01</span>
+                        <div class="timeline-body">
+                            <h3>Early Life</h3>
+                            <p>Born in Russia to a well-off family, she lived there until age five before moving to Japan through her fourth year of elementary school, developing talents in ballet, dance, and self-defense.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-step" aria-hidden="true">02</span>
+                        <div class="timeline-body">
+                            <h3>Time in Vladivostok</h3>
+                            <p>After returning to Vladivostok to finish elementary school, repeated disappointment with unmotivated peers shaped her guarded, perfectionistic demeanor.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-step" aria-hidden="true">03</span>
+                        <div class="timeline-body">
+                            <h3>Return to Japan</h3>
+                            <p>At age fourteen, during her third year of junior high school, her father's work brought the family back to Japan, leading her to transfer into the prestigious Seirei Private Academy.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-step" aria-hidden="true">04</span>
+                        <div class="timeline-body">
+                            <h3>Academic Success</h3>
+                            <p>Even after five years abroad, she placed first in her grade on the proficiency exam immediately after transferring, quickly becoming one of the school's standout figures.</p>
+                        </div>
+                    </li>
+                </ol>
             </section>
 
-            <section id="relationships" class="content-section">
-                <h2>Relationships</h2>
-                <div class="relationships-grid">
-                    <div class="relationship-card">
-                        <h3>Masachika Kuze</h3>
-                        <p><strong>Love Interest</strong></p>
-                        <p>The boy who isn't interested in her despite her popularity. She's hopelessly in love with him but often teases him and gets jealous when he interacts with other girls.</p>
-                    </div>
-                    <div class="relationship-card">
+            <section id="relationships" class="content-section" aria-labelledby="heading-relationships">
+                <div class="section-header">
+                    <span class="section-index">04</span>
+                    <h2 id="heading-relationships">Relationships</h2>
+                </div>
+                <div class="relationships-layout">
+                    <article class="surface-card relationship-lead">
+                        <div class="relationship-lead-meta">
+                            <p class="role-label">Love interest</p>
+                            <h3>Masachika Kuze</h3>
+                        </div>
+                        <p>The classmate seemingly indifferent to her popularity. She is deeply attached to him, hiding genuine affection behind teasing banter, quiet jealousy, and occasional Russian whispers.</p>
+                    </article>
+                    <article class="surface-card relationship-card">
+                        <p class="role-label">Rival &amp; friend</p>
                         <h3>Yuki Suou</h3>
-                        <p><strong>Rival & Friend</strong></p>
-                        <p>One of the two most beautiful girls in their grade alongside Alisa. They have a complex relationship as rivals but also friends.</p>
-                    </div>
-                    <div class="relationship-card">
+                        <p>Recognized alongside Alisa as one of the two most admired girls in their grade, sharing a sharp-witted rivalry tempered by mutual respect and friendship.</p>
+                    </article>
+                    <article class="surface-card relationship-card">
+                        <p class="role-label">Older sister</p>
                         <h3>Maria Mikhailovna Kujou</h3>
-                        <p><strong>Older Sister</strong></p>
-                        <p>Her older sister, also known as Masha. Alisa's ethereal beauty contrasts with Maria's grounded beauty.</p>
-                    </div>
-                    <div class="relationship-card">
-                        <h3>Family</h3>
-                        <p><strong>Parents</strong></p>
-                        <p>Mikhail Makarovich Kujou (Father) and Akemi Kujou (Mother). Her father's work brought the family back to Japan.</p>
-                    </div>
+                        <p>Her gentle older sister, known as Masha, whose warm and approachable charm contrasts with Alisa's poised, solitary presence.</p>
+                    </article>
+                    <article class="surface-card relationship-card">
+                        <p class="role-label">Parents</p>
+                        <h3>Kujou Family</h3>
+                        <p>Mikhail Makarovich Kujou (Father) and Akemi Kujou (Mother). Her father's career prompted the family's return from Vladivostok to Japan.</p>
+                    </article>
                 </div>
             </section>
 
-            <section id="gallery" class="content-section">
-                <h2>Character Gallery</h2>
+            <section id="gallery" class="content-section" aria-labelledby="heading-gallery">
+                <div class="section-header">
+                    <span class="section-index">05</span>
+                    <h2 id="heading-gallery">Character Gallery</h2>
+                </div>
                 <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="images/alisa-light-novel-cover.png" alt="Light Novel Vol. 1 Cover" class="gallery-image">
-                        <div class="gallery-placeholder" style="display: none;">
-                            <span>Light Novel Vol. 1 Cover</span>
+                    <button type="button" class="gallery-item gallery-portrait" data-gallery-item data-index="0" data-title="Official Light Novel Cover" data-category="Light Novel" data-description="Official Volume 1 cover illustration featuring Alisa in a white sundress framed by warm morning light." data-src="images/alisa-light-novel-cover.webp">
+                        <div class="gallery-thumb">
+                            <img src="images/alisa-light-novel-cover.webp" width="1600" height="1147" alt="Light Novel Vol. 1 Cover" class="gallery-image gallery-focus-top" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden><span>Light Novel Vol. 1 Cover</span></div>
                         </div>
-                        <p>Official Light Novel Cover</p>
+                        <div class="gallery-caption">
+                            <span class="gallery-tag">Light Novel</span>
+                            <span class="gallery-title">Official Light Novel Cover</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item gallery-portrait" data-gallery-item data-index="1" data-title="Seirei Academy Uniform" data-category="Illustration" data-description="Alisa in the Seirei Private Academy uniform with her signature red ribbon and silver half-ponytail." data-src="images/alisa-school-uniform.webp">
+                        <div class="gallery-thumb">
+                            <img src="images/alisa-school-uniform.webp" width="1116" height="1600" alt="School Uniform" class="gallery-image gallery-focus-top" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden><span>School Uniform</span></div>
+                        </div>
+                        <div class="gallery-caption">
+                            <span class="gallery-tag">Academy</span>
+                            <span class="gallery-title">Seirei Academy Uniform</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item gallery-portrait manga-item" data-gallery-item data-index="2" data-title="Manga Adaptation — Alisa Kujou" data-category="Manga Panel" data-description="This black-and-white manga panel showcases Alisa's character design in the manga adaptation. Fine line art and cross-hatching contrast her commanding poise with her playful, expressive side." data-src="images/alisa-manga-art.webp">
+                        <div class="gallery-thumb">
+                            <img src="images/alisa-manga-art.webp" width="1000" height="1571" alt="Manga Adaptation Panel of Alisa Kujou" class="gallery-image gallery-focus-top" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden><span>Manga Art</span></div>
+                            <span class="gallery-expand-badge" aria-hidden="true">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <polyline points="9 21 3 21 3 15"></polyline>
+                                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                                </svg>
+                            </span>
+                        </div>
+                        <div class="gallery-caption">
+                            <span class="gallery-tag">Manga</span>
+                            <span class="gallery-title">Manga Adaptation</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item gallery-landscape" data-gallery-item data-index="3" data-title="Everyday Casual Outfit" data-category="Character Art" data-description="Casual off-duty outfit highlighting a relaxed, playful expression rarely seen at school." data-src="images/alisa-casual-outfit.webp">
+                        <div class="gallery-thumb">
+                            <img src="images/alisa-casual-outfit.webp" width="1200" height="675" alt="Casual Outfit" class="gallery-image gallery-focus-upper" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden><span>Casual Outfit</span></div>
+                        </div>
+                        <div class="gallery-caption">
+                            <span class="gallery-tag">Casual</span>
+                            <span class="gallery-title">Everyday Casual Outfit</span>
+                        </div>
+                    </button>
+
+                    <button type="button" class="gallery-item gallery-landscape" data-gallery-item data-index="4" data-title="Promotional Illustration" data-category="Key Visual" data-description="Close-up promotional art spotlighting her sapphire eyes and soft expression." data-src="images/alisa-special-art.webp">
+                        <div class="gallery-thumb">
+                            <img src="images/alisa-special-art.webp" width="1200" height="675" alt="Special Art" class="gallery-image gallery-focus-center" loading="lazy" decoding="async">
+                            <div class="image-fallback" hidden><span>Special Art</span></div>
+                        </div>
+                        <div class="gallery-caption">
+                            <span class="gallery-tag">Special</span>
+                            <span class="gallery-title">Promotional Illustration</span>
+                        </div>
+                    </button>
+                </div>
+            </section>
+
+            <section id="trivia" class="content-section" aria-labelledby="heading-trivia">
+                <div class="section-header">
+                    <span class="section-index">06</span>
+                    <h2 id="heading-trivia">Trivia &amp; Details</h2>
+                </div>
+                <div class="dossier-grid">
+                    <div class="dossier-cell">
+                        <h3>Personal information</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>Birth date</dt>
+                                <dd class="mono-value">November 7 (Scorpio)</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Age</dt>
+                                <dd class="mono-value">15–16 years</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Aliases</dt>
+                                <dd>Alya (<span lang="ru">Аля</span>), Princess Alisa</dd>
+                            </div>
+                        </dl>
                     </div>
-                    <div class="gallery-item">
-                        <img src="images/alisa-school-uniform.png" alt="School Uniform" class="gallery-image">
-                        <div class="gallery-placeholder" style="display: none;">
-                            <span>School Uniform</span>
-                        </div>
-                        <p>Seirei Academy Uniform</p>
+                    <div class="dossier-cell">
+                        <h3>Name etymology &amp; skills</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>Alisa</dt>
+                                <dd>Russian form of Alice ("noble", "joy")</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Kujou (<span lang="ja">九条</span>)</dt>
+                                <dd>Nine (<span lang="ja">九</span>) and article (<span lang="ja">条</span>)</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Talents</dt>
+                                <dd>Ballet, self-defense, soprano singing</dd>
+                            </div>
+                        </dl>
                     </div>
-                    <div class="gallery-item">
-                        <img src="images/alisa-casual-outfit.png" alt="Casual Outfit" class="gallery-image">
-                        <div class="gallery-placeholder" style="display: none;">
-                            <span>Casual Outfit</span>
-                        </div>
-                        <p>Everyday Clothes</p>
+                    <div class="dossier-cell">
+                        <h3>Voice actors &amp; affiliations</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>Japanese VA</dt>
+                                <dd>Sumire Uesaka</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>English VA</dt>
+                                <dd>Sarah Natochenny</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Affiliations</dt>
+                                <dd>Seirei Student Council (Treasurer)</dd>
+                            </div>
+                        </dl>
                     </div>
-                    <div class="gallery-item">
-                        <img src="images/alisa-special-art.png" alt="Special Art" class="gallery-image">
-                        <div class="gallery-placeholder" style="display: none;">
-                            <span>Special Art</span>
-                        </div>
-                        <p>Promotional Illustration</p>
-                    </div>
-                    <div class="gallery-item manga-item" onclick="openMangaModal()">
-                        <img src="images/alisa-manga-art.png" alt="Manga Art" class="gallery-image">
-                        <div class="gallery-placeholder" style="display: none;">
-                            <span>Manga Art</span>
-                        </div>
-                        <p>Manga Adaptation</p>
+                    <div class="dossier-cell">
+                        <h3>Media debut</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>Light Novel</dt>
+                                <dd class="mono-value">Vol. 1, Prologue</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Manga</dt>
+                                <dd class="mono-value">Vol. 1, Chapter 1</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Anime</dt>
+                                <dd class="mono-value">Episode 1</dd>
+                            </div>
+                        </dl>
                     </div>
                 </div>
             </section>
 
-            <section id="trivia" class="content-section">
-                <h2>Trivia & Details</h2>
-                <div class="trivia-grid">
-                    <div class="trivia-card">
-                        <h3>Personal Information</h3>
-                        <ul>
-                            <li><strong>Birth Date:</strong> November 7 (Scorpio ♏)</li>
-                            <li><strong>Age:</strong> 15-16 years old</li>
-                            <li><strong>Aliases:</strong> Alya, Princess Alisa, Younger Kujou</li>
-                        </ul>
+            <section id="series" class="content-section" aria-labelledby="heading-series">
+                <div class="section-header">
+                    <span class="section-index">07</span>
+                    <h2 id="heading-series">Series &amp; Credits</h2>
+                </div>
+                <div class="appearance-grid">
+                    <div class="surface-card">
+                        <h3>Original work</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>English title</dt>
+                                <dd>Alya Sometimes Hides Her Feelings in Russian</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Japanese title</dt>
+                                <dd lang="ja">時々ボソッとロシア語でデレる隣のアーリャさん</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Author</dt>
+                                <dd>Sunsunsun</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Illustrator</dt>
+                                <dd>Momoco</dd>
+                            </div>
+                        </dl>
                     </div>
-                    <div class="trivia-card">
-                        <h3>Voice Actors</h3>
-                        <ul>
-                            <li><strong>Japanese VA:</strong> Sumire Uesaka</li>
-                            <li><strong>English VA:</strong> Sarah Natochenny</li>
-                        </ul>
-                    </div>
-                    <div class="trivia-card">
-                        <h3>Affiliations</h3>
-                        <ul>
-                            <li>Kujou Family</li>
-                            <li>Seirei Private Academy</li>
-                            <li>High School Student Council (Treasurer)</li>
-                            <li>School Festival Committee</li>
-                        </ul>
-                    </div>
-                    <div class="trivia-card">
-                        <h3>Media Debut</h3>
-                        <ul>
-                            <li><strong>Light Novel:</strong> Volume 1, Prologue</li>
-                            <li><strong>Manga:</strong> Volume 1, Chapter 1</li>
-                            <li><strong>Anime:</strong> Episode 1</li>
-                        </ul>
+                    <div class="surface-card">
+                        <h3>Publication &amp; tribute notice</h3>
+                        <dl class="spec-list">
+                            <div class="spec-row">
+                                <dt>Imprint</dt>
+                                <dd>Kadokawa Sneaker Bunko</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Anime studio</dt>
+                                <dd>Doga Kobo (<span class="mono-value">2024</span>)</dd>
+                            </div>
+                            <div class="spec-row">
+                                <dt>Project status</dt>
+                                <dd>Non-commercial unofficial fan tribute</dd>
+                            </div>
+                        </dl>
+                        <p class="tribute-note">
+                            This site is an independent fan-made character archive created for informational and appreciation purposes. All characters, stories, and official artwork belong to their respective creators and rights holders.
+                        </p>
                     </div>
                 </div>
             </section>
@@ -260,194 +572,72 @@
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <p>Character information sourced from <a href="https://roshidere.fandom.com/wiki/Alisa_Mikhailovna_Kujou" target="_blank">Roshidere Wiki</a></p>
-            <p>© 2024 Alisa Mikhailovna Kujou Fan Page</p>
+        <div class="container footer-inner">
+            <div class="footer-meta-col">
+                <p class="footer-note">
+                    Character data sourced from
+                    <a href="https://roshidere.fandom.com/wiki/Alisa_Mikhailovna_Kujou" target="_blank" rel="noopener noreferrer">
+                        Roshidere Wiki
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </a>
+                </p>
+                <p class="footer-copy">
+                    Unofficial Fan Tribute · Alya Sometimes Hides Her Feelings in Russian © Sunsunsun, Momoco / Kadokawa · All official artwork belongs to its respective owners.
+                </p>
+            </div>
+            <div class="footer-actions">
+                <a href="#top" class="back-to-top">
+                    Back to top
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="12" y1="19" x2="12" y2="5"></line>
+                        <polyline points="5 12 12 5 19 12"></polyline>
+                    </svg>
+                </a>
+            </div>
         </div>
     </footer>
 
-    <!-- Manga Modal -->
-    <div id="mangaModal" class="manga-modal">
-        <div class="manga-modal-content">
-            <div class="manga-modal-header">
-                <h3>Manga Adaptation - Alisa Kujou</h3>
-                <button class="manga-modal-close" onclick="closeMangaModal()">&times;</button>
+    <!-- Accessible Illustration Lightbox Modal -->
+    <div id="galleryModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-panel" tabindex="-1">
+            <div class="modal-header">
+                <div>
+                    <p id="modalCategory" class="modal-category"></p>
+                    <h3 id="modalTitle"></h3>
+                </div>
+                <div class="modal-actions">
+                    <span id="modalCounter" class="modal-counter">01 / 05</span>
+                    <button type="button" class="modal-nav-btn" id="modalPrevBtn" aria-label="Previous gallery illustration">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button type="button" class="modal-nav-btn" id="modalNextBtn" aria-label="Next gallery illustration">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
             </div>
-            <img src="images/alisa-manga-art.png" alt="Manga Art - Alisa Kujou" class="manga-modal-image">
-            <div class="manga-modal-description">
-                <h4>About This Manga Panel</h4>
-                <p>This black and white manga panel showcases Alisa's character design in the manga adaptation of the series. The intricate line art captures her ethereal beauty and tsundere personality, with detailed shading that brings depth to her expression and the overall composition.</p>
-                <p><strong>Art Style:</strong> Traditional manga illustration with fine line work and cross-hatching techniques.</p>
+            <div class="modal-media">
+                <img id="modalImage" src="" alt="" class="modal-image">
+            </div>
+            <div class="modal-description">
+                <p id="modalDescription"></p>
             </div>
         </div>
     </div>
 
-    <script>
-        // Carousel functionality
-        let slideIndex = 1;
-        let autoSlideInterval;
-
-        function showSlide(n) {
-            const slides = document.querySelectorAll('.carousel-slide');
-            const indicators = document.querySelectorAll('.indicator');
-            
-            if (n > slides.length) slideIndex = 1;
-            if (n < 1) slideIndex = slides.length;
-            
-            slides.forEach(slide => slide.classList.remove('active'));
-            indicators.forEach(indicator => indicator.classList.remove('active'));
-            
-            slides[slideIndex - 1].classList.add('active');
-            indicators[slideIndex - 1].classList.add('active');
-        }
-
-        function changeSlide(n) {
-            slideIndex += n;
-            showSlide(slideIndex);
-            resetAutoSlide();
-        }
-
-        function currentSlide(n) {
-            slideIndex = n;
-            showSlide(slideIndex);
-            resetAutoSlide();
-        }
-
-        function autoSlide() {
-            slideIndex++;
-            showSlide(slideIndex);
-        }
-
-        function startAutoSlide() {
-            autoSlideInterval = setInterval(autoSlide, 4000); // Change slide every 4 seconds
-        }
-
-        function resetAutoSlide() {
-            clearInterval(autoSlideInterval);
-            startAutoSlide();
-        }
-
-        // Handle image loading errors
-        function handleImageError(img) {
-            img.style.display = 'none';
-            const placeholder = img.nextElementSibling;
-            if (placeholder && placeholder.classList.contains('image-placeholder')) {
-                placeholder.style.display = 'flex';
-            }
-        }
-
-        // Initialize carousel
-        document.addEventListener('DOMContentLoaded', function() {
-            showSlide(slideIndex);
-            startAutoSlide();
-            
-            // Pause auto-slide on hover
-            const carousel = document.querySelector('.image-carousel');
-            carousel.addEventListener('mouseenter', () => clearInterval(autoSlideInterval));
-            carousel.addEventListener('mouseleave', startAutoSlide);
-            
-            // Handle image loading errors for carousel
-            const carouselImages = document.querySelectorAll('.carousel-image');
-            carouselImages.forEach(img => {
-                img.addEventListener('error', () => handleImageError(img));
-            });
-            
-            // Handle image loading errors for gallery
-            const galleryImages = document.querySelectorAll('.gallery-image');
-            galleryImages.forEach(img => {
-                img.addEventListener('error', () => handleImageError(img));
-            });
-        });
-
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-
-        // Add active class to navigation items on scroll
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('.content-section');
-            const navLinks = document.querySelectorAll('.navigation a');
-            
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop;
-                const sectionHeight = section.clientHeight;
-                if (scrollY >= (sectionTop - 200)) {
-                    current = section.getAttribute('id');
-                }
-            });
-
-            navLinks.forEach(link => {
-                link.classList.remove('active');
-                if (link.getAttribute('href') === `#${current}`) {
-                    link.classList.add('active');
-                }
-            });
-        });
-
-        // Manga Modal functionality
-        function openMangaModal() {
-            const modal = document.getElementById('mangaModal');
-            modal.style.display = 'block';
-            document.body.style.overflow = 'hidden'; // Prevent background scrolling
-            
-            // Add entrance animation
-            const modalContent = modal.querySelector('.manga-modal-content');
-            modalContent.style.animation = 'modalSlideIn 0.3s ease-out';
-        }
-
-        function closeMangaModal() {
-            const modal = document.getElementById('mangaModal');
-            modal.style.display = 'none';
-            document.body.style.overflow = 'auto'; // Restore scrolling
-        }
-
-        // Close modal when clicking outside of it
-        window.addEventListener('click', (event) => {
-            const modal = document.getElementById('mangaModal');
-            if (event.target === modal) {
-                closeMangaModal();
-            }
-        });
-
-        // Close modal with Escape key
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'Escape') {
-                closeMangaModal();
-            }
-        });
-
-        // Add special hover effects for manga panel
-        document.addEventListener('DOMContentLoaded', function() {
-            const mangaItem = document.querySelector('.manga-item');
-            if (mangaItem) {
-                // Add cursor pointer to indicate clickability
-                mangaItem.style.cursor = 'pointer';
-                
-                // Add keyboard accessibility
-                mangaItem.setAttribute('tabindex', '0');
-                mangaItem.setAttribute('role', 'button');
-                mangaItem.setAttribute('aria-label', 'Open manga panel in larger view');
-                
-                // Handle keyboard interaction
-                mangaItem.addEventListener('keydown', (event) => {
-                    if (event.key === 'Enter' || event.key === ' ') {
-                        event.preventDefault();
-                        openMangaModal();
-                    }
-                });
-            }
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>

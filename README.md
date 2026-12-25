@@ -1,64 +1,48 @@
-# Alisa Mikhailovna Kujou - The Solitary Princess
+# Alisa Mikhailovna Kujou — The Solitary Princess
 
-A beautiful GitHub Pages site dedicated to Alisa Mikhailovna Kujou (アリサ・ミハイロヴナ・九条), the main female protagonist from the Roshidere series.
+An unofficial fan-made GitHub Pages tribute and character archive dedicated to **Alisa Mikhailovna Kujou** (アリサ・ミハイロヴナ・九条), the main female protagonist of *Alya Sometimes Hides Her Feelings in Russian* (*Roshidere*).
 
-## 🌟 About
-
-This is a fan-made tribute page showcasing the character Alisa Mikhailovna Kujou, also known as "The Solitary Princess" or "Alya". The site features detailed information about her appearance, personality, background, relationships, and trivia.
-
-## 📖 Character Overview
+## Character Overview
 
 - **Full Name**: Alisa Mikhailovna Kujou (アリサ・ミハイロヴナ・九条)
 - **Nicknames**: Alya, Princess Alisa, The Solitary Princess
-- **Age**: 15-16 years old
-- **Birth Date**: November 7 (Scorpio ♏)
+- **Affiliation**: Seirei Private Academy (Student Council Treasurer)
+- **Age**: 15–16 years old
+- **Birth Date**: November 7 (Scorpio)
 - **Height**: 170 cm
 - **Eye Color**: Blue (sapphire-like)
 - **Hair Color**: Silver (originally blonde)
 
-## 🎭 Character Traits
+## Features
 
-- **Personality**: Tsundere, academically excellent, possessive, proud of her beauty
-- **Role**: First-year student at Seirei Private Academy, Student Council Treasurer
-- **Specialties**: Top grades, sports, beauty that rivals celebrities
-- **Love Interest**: Masachika Kuze
+- **Archival Light & Dark Themes**: Warm archival paper palette (`#f8f7f4`) paired with an ink dark theme (`#0b0d14`) that respects `prefers-color-scheme` and persists via `localStorage`.
+- **Interactive Russian Whispers**: Browse Alisa's signature Russian phrases with transliteration and an on-demand meaning toggle.
+- **Hero Portrait Carousel & Gallery Lightbox**: Keyboard-accessible (`ArrowLeft` / `ArrowRight` / `Escape`) carousel and full lightbox modal with previous/next navigation across all 5 WebP illustrations.
+- **Responsive & Accessible**: Mobile-first layout, `skip-link`, `focus-visible` outlines, `prefers-reduced-motion` support, and optimized WebP assets with explicit image dimensions.
 
-## 🎨 Features
+## Sections
 
-- **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
-- **Modern UI**: Beautiful gradient backgrounds and smooth animations
-- **Interactive Navigation**: Smooth scrolling between sections
-- **Comprehensive Information**: Detailed character information organized in sections
-- **Visual Appeal**: Elegant card-based layout with hover effects
+1. **Appearance** — Physical features and distinctive traits
+2. **Personality** — Academic excellence, tsundere nature, pride, and independence
+3. **Background** — Early life, Vladivostok, return to Japan, and academic success
+4. **Relationships** — Masachika Kuze, Yuki Suou, Maria Mikhailovna Kujou, and family
+5. **Character Gallery** — Light Novel, Academy, Manga, Casual, and Promotional illustrations
+6. **Trivia & Details** — Personal info, voice actors, affiliations, and media debuts
+7. **Series & Credits** — Original work metadata and fan-tribute disclaimer
 
-## 📱 Sections
+## Stack
 
-1. **Appearance**: Physical features and distinctive traits
-2. **Personality**: Character traits and behavioral patterns
-3. **Background**: Life story and development
-4. **Relationships**: Connections with other characters
-5. **Trivia**: Fun facts and additional details
+- **HTML5**: Semantic document structure with Open Graph metadata and inline SVG favicon
+- **CSS3**: Design-token custom properties, 4px spacing scale, CSS Grid/Flexbox, and dark mode
+- **Vanilla JavaScript**: Modular navigation, scroll-spy, reading progress, theme toggle, Russian whispers, carousel, and modal lightbox (`script.js`)
+- **Typography**: Newsreader, Instrument Sans, IBM Plex Mono, and Noto Sans JP (Google Fonts)
 
-## 🛠️ Technologies Used
+## Series Information & Credits
 
-- **HTML5**: Semantic markup structure
-- **CSS3**: Modern styling with gradients, animations, and responsive design
-- **JavaScript**: Smooth scrolling and interactive navigation
-- **Google Fonts**: Inter font family for typography
+*Alya Sometimes Hides Her Feelings in Russian* (*Tokidoki Bosotto Russia-go de Dereru Tonari no Alya-san* / *Roshidere*) is a light novel series written by **Sunsunsun** and illustrated by **Momoco**, published by Kadokawa Sneaker Bunko, with an anime adaptation produced by Doga Kobo (2024).
 
-## 📚 Source Information
+Character information is referenced from the [Roshidere Wiki](https://roshidere.fandom.com/wiki/Alisa_Mikhailovna_Kujou).
 
-All character information is sourced from the [Roshidere Wiki](https://roshidere.fandom.com/wiki/Alisa_Mikhailovna_Kujou).
+## Disclaimer
 
-## 🎯 Series Information
-
-**Roshidere** (The Angel Next Door Spoils Me Rotten) is a light novel series written by Saekisan and illustrated by Hanekoto. The series has been adapted into manga and anime.
-
-## 📄 License
-
-This project is a fan-made tribute and is for educational/non-commercial purposes only. All character rights belong to their respective owners.
-
-
----
-
-*"The Solitary Princess" - Alisa Mikhailovna Kujou*
+This project is an **unofficial, non-commercial fan tribute** created for educational and appreciation purposes only. All characters, stories, and official artwork belong to their respective creators and copyright holders.
